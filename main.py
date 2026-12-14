@@ -1,3 +1,5 @@
+"""Write the phone battery's one-liner to entry.txt."""
+
 import os
 
 TEXT = (
